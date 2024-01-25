@@ -1,6 +1,7 @@
 # Welcome to the 44643Sec04Team05Spring2024FinalProject wiki!
 
 ## The Legal case Management System
+Develop a legal Case Management System that will help the law firms track the case progress with our software. Its an Enterprise Resource Planning Software.
 
 ### Roles and Responsibilities
 
