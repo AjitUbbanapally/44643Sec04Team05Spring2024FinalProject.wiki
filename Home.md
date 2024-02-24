@@ -76,7 +76,12 @@ The Navigation among different screens is as follows :
 ![screen8](https://github.com/AjitUbbanapally/44643Sec04Team05Spring2024FinalProject/assets/143151335/936dce05-5e3f-42e8-8de3-cd3ccf473c92)
 
 
+### Basic UI Configurations
 
+- Configured UI of Login page
+- Added functionalities, Constriants for views
+- configured the dashboard page
+- Configured firebase
 
 
 
