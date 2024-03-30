@@ -64,6 +64,10 @@ The Navigation among different screens is as follows :
 ![screen4](https://github.com/AjitUbbanapally/44643Sec04Team05Spring2024FinalProject/assets/142938211/0fda3a56-32e3-41c3-8c5c-f04f0b3e86f4)
 
 ### Screen5 -- PARTY/CLIENT RELATED BASIC DETAILS
+Party Detail Page
+It should have an scroll view of all the data of the party fetched from database and it should have 3 buttons at the top. The 3 buttons will be Edit, Delete and Create Matter.
+Edit button should make all the above text fields editable and saving the edit should make changes to firebase. Delete should delete the record. Create Matter should redirect to a new page.
+
 ![Screen5](https://github.com/AjitUbbanapally/44643Sec04Team05Spring2024FinalProject/assets/142938211/6c55dfed-301c-44f5-8e32-13a4eb149e2c)
 
 ### Screen 6 -- CLIENTS DETAILED CASE INFORMATION
@@ -74,6 +78,7 @@ The Navigation among different screens is as follows :
 
 ### Screen8 -- Check profile check
 ![screen8](https://github.com/AjitUbbanapally/44643Sec04Team05Spring2024FinalProject/assets/143151335/936dce05-5e3f-42e8-8de3-cd3ccf473c92)
+
 
 
 ### Basic UI Configurations
