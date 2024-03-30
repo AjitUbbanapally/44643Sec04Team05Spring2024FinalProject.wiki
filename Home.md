@@ -93,7 +93,7 @@ The Navigation among different screens is as follows :
 - added reset functionality so that user can set their new password
 
 ### Predict score page
-- Working on Machine learning model so as to train the model for predicting the scores based on past data.
+- Working on Machine learning model so as to train the model for predicting the profile scores based on past data.
 
 ### Eureka framework
 - added some components from Eureka Package into Matter view page
