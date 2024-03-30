@@ -83,5 +83,23 @@ The Navigation among different screens is as follows :
 - configured the dashboard page
 - Configured firebase
 
+### User Interface design
+- Added additional view controllers
+- Created cocoa class for each view controllers
+- Implemented navigation feature between each view controllers
+
+
+### Reset Password Page
+- added reset functionality so that user can set their new password
+
+### Predict score page
+- Working on Machine learning model so as to train the model for predicting the scores based on past data.
+
+### Euerka framework
+- added some components from Eureka Pachkage into Matter view page
+
+
+
+
 
 
