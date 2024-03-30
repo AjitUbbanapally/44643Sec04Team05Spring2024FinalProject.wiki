@@ -95,8 +95,8 @@ The Navigation among different screens is as follows :
 ### Predict score page
 - Working on Machine learning model so as to train the model for predicting the scores based on past data.
 
-### Euerka framework
-- added some components from Eureka Pachkage into Matter view page
+### Eureka framework
+- added some components from Eureka Package into Matter view page
 
 
 
