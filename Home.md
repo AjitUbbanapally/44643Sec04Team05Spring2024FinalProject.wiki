@@ -94,14 +94,26 @@ Edit button should make all the above text fields editable and saving the edit s
 - Implemented navigation feature between each view controllers
 
 
-### Reset Password Page
-- added reset functionality so that user can set their new password
-
-### Predict score page
-- Working on Machine learning model so as to train the model for predicting the profile scores based on past data.
-
 ### Eureka framework
 - added some components from Eureka Package into Matter view page
+
+### Reset Password Page
+- added reset functionality so that user can set their new password
+- User can reset his passsword using email ID
+- Reset page is part of the UI Navigation View
+
+### Eureka framework
+- added some components from Eureka Pachkage into Matter view page
+
+### configured calender 
+- The user can enter ones Date of birth using a scroll through option
+
+ ### Predict score page
+- Working on Machine learning model so as to train the model for predicting the profile scores based on past data.
+- The input attributes used to train the machine learning model have been decided based on which the profile score would be computed and decision would be made whether to accept the case or not.
+
+### Split view Integration
+Right after successful login , in the split view various options would be available using which the legal advisor can navigfate through to the corresponding page.
 
 
 
